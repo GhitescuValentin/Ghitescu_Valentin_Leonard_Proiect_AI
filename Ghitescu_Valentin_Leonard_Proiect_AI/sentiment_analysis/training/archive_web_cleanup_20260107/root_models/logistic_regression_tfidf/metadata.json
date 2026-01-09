@@ -1,0 +1,5 @@
+{
+  "model_type": "logistic_regression",
+  "timestamp": "2025-11-08T19:02:51.364074",
+  "feature_method": "tfidf"
+}

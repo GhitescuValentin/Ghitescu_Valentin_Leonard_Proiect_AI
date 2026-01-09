@@ -1,0 +1,31 @@
+text,sentiment,processed_text
+Amazing quality!,positive,amazing quality
+Imi place foarte mult!,positive,imi place foarte mult
+Complete waste of money!,negative,complete waste of money
+"It's okay, nothing special.",neutral,it s okay nothing special
+"Excelent, recomand!",positive,excelent recomand
+Works as expected.,neutral,works as expected
+"Foarte rau, pierdere de timp.",negative,foarte rau pierdere de timp
+"Groaznic, nu recomand!",negative,groaznic not_recomand
+Don't buy this!,negative,don t buy this
+"Perfect, multumesc!",positive,perfect multumesc
+"Este ok, nimic special.",neutral,este ok nimic special
+Sunt foarte fericit cu acest produs!,positive,sunt foarte fericit cu acest produs
+Nu imi place deloc.,negative,not_imi place deloc
+Sunt foarte dezamagit.,negative,sunt foarte dezamagit
+I hate this product!,negative,i hate this product
+Average quality.,neutral,average quality
+Satisfacator pentru pret.,neutral,satisfacator pentru pret
+Excellent service!,positive,excellent service
+Fair enough.,neutral,fair enough
+"Perfect, thank you!",positive,perfect thank you
+Dezastru total!,negative,dezastru total
+I love this product!,positive,i love this product
+"Decent, dar poate fi imbunatatit.",neutral,decent dar poate fi imbunatatit
+Worst experience ever!,negative,worst experience ever
+Great experience!,positive,great experience
+"In regula, indeplineste scopul.",neutral,in regula indeplineste scopul
+"Minunat, exact ce cautam!",positive,minunat exact ce cautam
+Decent product.,neutral,decent product
+"Normal, fara impresii deosebite.",neutral,normal fara impresii deosebite
+Terrible quality!,negative,terrible quality

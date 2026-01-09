@@ -1,0 +1,12 @@
+{
+  "label_encoder": {
+    "negative": 0,
+    "neutral": 1,
+    "positive": 2
+  },
+  "label_decoder": {
+    "0": "negative",
+    "1": "neutral",
+    "2": "positive"
+  }
+}

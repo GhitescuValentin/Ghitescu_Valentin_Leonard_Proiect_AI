@@ -1,0 +1,61 @@
+text,sentiment
+"Sunt foarte fericit și bucuros astăzi!",positive
+"Îmi place foarte mult această carte extraordinară!",positive
+"Este fantastic și minunat!",positive
+"Adorabile! Îmi place enorm!",positive
+"Excelent! Peste așteptări!",positive
+"Sunt încântat de rezultat!",positive
+"Minunat! Exact ce căutam!",positive
+"Perfect! Recomand cu căldură!",positive
+"Superb! Mă bucur foarte mult!",positive
+"Extraordinar! Sunt foarte mulțumit!",positive
+"Iubesc această experiență!",positive
+"Fantastic! Depășește așteptările!",positive
+"Minunat să lucrez cu aceasta!",positive
+"Sunt foarte impresionat pozitiv!",positive
+"Excellent work! Love it!",positive
+"Amazing! I'm so happy!",positive
+"Perfect! Exactly what I needed!",positive
+"Wonderful! Highly recommend!",positive
+"Outstanding! Exceeded expectations!",positive
+"Brilliant! I'm thrilled!",positive
+"Sunt foarte trist și dezamăgit.",negative
+"Urăsc această situație complet!",negative
+"Este oribil și dezgustător!",negative
+"Groaznic! Nu îmi place deloc!",negative
+"Dezastru total! Foarte rău!",negative
+"Sunt supărat și nemulțumit!",negative
+"Îmi pare foarte rău pentru asta!",negative
+"Detestabil! Îmi displac complet!",negative
+"Foarte neplăcut și frustrant!",negative
+"Sunt dezamăgit profund!",negative
+"Înfiorător! Nu recomand nimănui!",negative
+"Dureros și foarte neplăcut!",negative
+"Sunt furios pe această situație!",negative
+"Îmi displace enorm această experiență!",negative
+"Terrible! I hate this completely!",negative
+"Awful! Very disappointing!",negative
+"Horrible! Don't recommend it!",negative
+"Disgusting! Waste of time!",negative
+"Pathetic! I'm very upset!",negative
+"Dreadful! Absolutely terrible!",negative
+"Este ok, nimic special.",neutral
+"Produsul este decent, acceptabil.",neutral
+"Nu este rău, dar nici extraordinar.",neutral
+"În regulă, îndeplinește scopul.",neutral
+"Normal, fără impresii deosebite.",neutral
+"Corect, dar poate fi îmbunătățit.",neutral
+"Satisfăcător pentru nevoile de bază.",neutral
+"Mediocru, dar funcțional.",neutral
+"Adecvat pentru uz general.",neutral
+"Standard, fără surprize.",neutral
+"Rezonabil, dar nu impresionant.",neutral
+"Obișnuit, nimic remarcabil.",neutral
+"Potrivit, îndeplinește cerințele.",neutral
+"Moderat, nici bun nici rău.",neutral
+"It's okay, nothing special.",neutral
+"Average quality, acceptable.",neutral
+"Not bad, but not great either.",neutral
+"Decent, serves its purpose.",neutral
+"Fair enough, meets expectations.",neutral
+"Standard quality, works fine.",neutral

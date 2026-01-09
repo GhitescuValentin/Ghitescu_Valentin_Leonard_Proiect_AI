@@ -1,0 +1,43 @@
+================================================================================
+RAPORT FINAL - SISTEM DE ANALIZA A SENTIMENTELOR
+================================================================================
+
+Data generarii: 2026-01-07 15:11:28
+
+INFORMATII DATASET:
+------------------------------
+Total texte: 30
+Distributia claselor:
+  • Positive: 10 (33.3%)
+  • Negative: 10 (33.3%)
+  • Neutral: 10 (33.3%)
+Lungime medie text: 21.6 caractere
+Numar mediu cuvinte: 3.2
+
+REZULTATELE MODELELOR:
+------------------------------
+              Model  Accuracy  F1-Score
+logistic_regression  0.333333  0.333333
+
+Cel mai bun model: logistic_regression
+
+
+RECOMANDARI:
+--------------------
+1. Pentru imbunatatirea performantei, considerati:
+   • Utilizarea unui dataset mai mare si diversificat
+   • Fine-tuning pe modele BERT pentru acuratete superioara
+   • Implementarea tehnicilor de data augmentation
+2. Pentru aplicatii practice:
+   • Testati sistemul pe date reale din social media
+   • Implementati sistem de feedback pentru imbunatatire continua
+   • Monitorizati performanta in timp pentru drift detection
+
+NOTA TEHNICA:
+ • Preprocesare imbunatatita: manipulare negatii, tokenizare emoticoane, normalizare
+ • Feature extraction: TF-IDF cu n-gramuri 1-3 si sublinear_tf pentru semnale mai bune in texte scurte
+ • Model tuning: GridSearchCV pentru LogisticRegression (C tuning) si salvare model/artifacts pentru interfata web
+
+================================================================================
+Raport generat de Sistemul de Analiza a Sentimentelor
+================================================================================

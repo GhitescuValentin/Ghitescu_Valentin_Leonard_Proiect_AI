@@ -1,0 +1,5 @@
+{
+  "model_type": "svm",
+  "timestamp": "2025-11-08T19:02:52.247868",
+  "feature_method": "tfidf"
+}
